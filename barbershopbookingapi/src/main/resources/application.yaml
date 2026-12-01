@@ -17,7 +17,7 @@ spring:
       include-message: always
       include-stacktrace: always
   datasource:
-    url: jdbc:mysql://localhost:3306/barbershop_booking_db
+    url: jdbc:mysql://mysql-db:3306/barbershop_booking_db
     driver-class-name: com.mysql.cj.jdbc.Driver
     username:
     password:
