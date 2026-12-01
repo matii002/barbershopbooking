@@ -3,13 +3,11 @@ package pl.mp.barbershopbookingapi.rest.internal.controller;
 import jakarta.validation.Valid;
 import lombok.AllArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
-import org.springframework.data.domain.Pageable;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.validation.BindingResult;
 import org.springframework.validation.FieldError;
 import org.springframework.web.bind.annotation.*;
-import pl.mp.barbershopbookingapi.rest.internal.dto.PageDto;
 import pl.mp.barbershopbookingapi.rest.internal.dto.ServiceDto;
 import pl.mp.barbershopbookingapi.rest.internal.dto.request.CreateServiceRequest;
 import pl.mp.barbershopbookingapi.rest.internal.dto.request.UpdateServiceRequest;
@@ -27,8 +25,8 @@ public class BarberServiceController {
     private final ServiceBarberService serviceBarberService;
 
     @GetMapping
-    public PageDto<ServiceDto> getAllBarberServices(Pageable pageable) {
-        return serviceBarberService.getAllBarberServices(pageable);
+    public List<ServiceDto> getAllBarberServices() {
+        return serviceBarberService.getAllBarberServices();
     }
 
     @GetMapping("/search")
