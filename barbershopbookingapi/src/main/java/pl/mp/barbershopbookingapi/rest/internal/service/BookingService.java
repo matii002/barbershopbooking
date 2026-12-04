@@ -63,7 +63,6 @@ public class BookingService {
         ClientEntity client = clientRepository.findById(createBookingRequest.getClientId()).orElseThrow();
         EmployeeEntity employee = employeeRepository.findById(createBookingRequest.getEmployeeId()).orElseThrow();
         ServiceEntity service = serviceRepository.findById(createBookingRequest.getServiceId()).orElseThrow();
-
         bookingMapper.toBookingDto(bookingRepository.save(
                         bookingMapper.toBookingEntity(
                                 createBookingRequest,
