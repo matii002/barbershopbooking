@@ -22,7 +22,8 @@ public class BookingEntity {
     private LocalDateTime startTime;
     @Column(nullable = false)
     @Enumerated(EnumType.STRING)
-    private Status status;
+    @Builder.Default
+    private Status status = Status.WAITING;
     @Builder.Default
     private LocalDateTime creationDate = LocalDateTime.now();
     private LocalDateTime modificationDate;
