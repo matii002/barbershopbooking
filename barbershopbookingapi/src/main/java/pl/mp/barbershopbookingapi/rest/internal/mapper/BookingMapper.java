@@ -19,7 +19,6 @@ public class BookingMapper {
     ) {
         return BookingEntity.builder()
                 .startTime(createBookingRequest.getStartTime())
-                .status(createBookingRequest.getStatus())
                 .client(client)
                 .employee(employee)
                 .service(service)
