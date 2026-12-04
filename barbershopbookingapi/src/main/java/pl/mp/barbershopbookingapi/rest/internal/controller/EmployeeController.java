@@ -27,8 +27,8 @@ public class EmployeeController {
     private final EmployeeService employeeService;
 
     @GetMapping
-    public PageDto<EmployeeDto> getAllEmployees(Pageable pageable) {
-        return employeeService.getAllEmployees(pageable);
+    public List<EmployeeDto> getAllEmployees() {
+        return employeeService.getAllEmployees();
     }
 
     @GetMapping("/search")
